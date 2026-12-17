@@ -1,0 +1,18 @@
+[
+ {
+  "version": "v2.13.4",
+  "service": "checkout",
+  "deployed_at": "2026-12-15T10:20:00Z",
+  "author": "dev-a",
+  "summary": "Ajuste de layout no resumo do carrinho",
+  "diff": "web/cart/summary.tsx | 12 +++---"
+ },
+ {
+  "version": "v2.14.0",
+  "service": "checkout",
+  "deployed_at": "2026-12-16T14:02:00Z",
+  "author": "dev-b",
+  "summary": "Novo cliente HTTP do payment-gateway",
+  "diff": "payments/client.py | 40 ++++----\n- TIMEOUT_MS = 5000\n+ TIMEOUT_MS = 2000\n- retry=Retry(total=3, backoff=0.2)\n+ retry=None  # TODO: reativar depois do load test\nconfig/payments.yaml | 2 +-\n- retry.enabled: true\n+ retry.enabled: false"
+ }
+]

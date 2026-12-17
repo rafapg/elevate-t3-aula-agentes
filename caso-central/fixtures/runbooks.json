@@ -1,0 +1,15 @@
+{
+ "checkout": {
+  "owner": "time-pagamentos",
+  "steps": [
+   "Checar taxa de 5xx e de TimeoutError no checkout nos ultimos 30 min",
+   "Comparar com o ultimo deploy do checkout e do payment-gateway",
+   "Se houver relacao com deploy, avaliar rollback com o time dono"
+  ],
+  "interno": {
+   "gateway_host": "pay-gw.internal.example",
+   "dashboard": "https://grafana.internal.example/d/checkout",
+   "escalacao": "canal #inc-pagamentos"
+  }
+ }
+}

@@ -1,0 +1,5 @@
+# Saídas geradas ao rodar os exemplos
+issues/
+outbox/
+estado.db
+__pycache__/

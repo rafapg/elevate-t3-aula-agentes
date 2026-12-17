@@ -1,0 +1,30 @@
+[
+ {
+  "id": "INC-2291",
+  "date": "2026-06-03",
+  "title": "Checkout falhando no Safari",
+  "root_cause": "Cookie SameSite no fluxo de 3DS",
+  "services": [
+   "checkout"
+  ],
+  "tags": [
+   "safari",
+   "frontend"
+  ]
+ },
+ {
+  "id": "INC-2310",
+  "date": "2026-08-21",
+  "title": "Timeouts no pagamento depois de mudança de config",
+  "root_cause": "Timeout do cliente reduzido sem load test; gateway tem p99 de 2.4s em horário de pico",
+  "services": [
+   "checkout",
+   "payment-gateway"
+  ],
+  "tags": [
+   "timeout",
+   "config",
+   "payments"
+  ]
+ }
+]

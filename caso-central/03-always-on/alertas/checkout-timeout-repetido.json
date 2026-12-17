@@ -1,0 +1,6 @@
+{
+  "service": "checkout",
+  "signature": "error_rate_high",
+  "text": "Taxa de erro do checkout acima de 5% (ainda disparando).",
+  "fired_at": "2026-12-16T14:12:00Z"
+}

@@ -1,0 +1,13 @@
+[project]
+name = "aula-agentes-dez-2026"
+version = "0.1.0"
+description = "Código da aula Desenvolvimento de Agentes, Elevate T3, dezembro de 2026"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=1.0",
+    "pydantic>=2.0",
+    "pydantic-ai-slim[openai]==2.81.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
